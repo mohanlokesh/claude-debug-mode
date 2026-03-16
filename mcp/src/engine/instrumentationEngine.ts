@@ -1,3 +1,4 @@
+import * as fs from 'node:fs';
 import { Instrument, InstrumentOptions, TimerOptions, FunctionProfileOptions } from '../types/instrument.js';
 import { SessionManager } from '../session.js';
 import { BaseStrategy } from '../strategies/base.js';
@@ -154,7 +155,6 @@ export function addFunctionProfile(options: FunctionProfileOptions): EngineResul
   }
 
   // Find function declaration line
-  const fs = require('node:fs') as typeof import('node:fs');
   const content = fs.readFileSync(options.file, 'utf-8');
   const lines = content.split('\n');
   let funcLine = -1;

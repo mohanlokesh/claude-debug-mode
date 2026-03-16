@@ -1,0 +1,11 @@
+[
+  {
+    "event": "Stop",
+    "hooks": [
+      {
+        "type": "prompt",
+        "prompt": "Before ending: If there is an active debug session (check with get_session_status), clean up by calling remove_instruments to remove all injected instrumentation code from source files, then call stop_debug_session to shut down the HTTP log server. This prevents orphaned debug instrumentation in source files."
+      }
+    ]
+  }
+]
