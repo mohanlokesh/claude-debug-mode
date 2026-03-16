@@ -1,0 +1,5 @@
+{
+  "name": "claude-debug-mode",
+  "description": "Hypothesis-driven debugging with instrumentation, inspired by Cursor AI's debug workflow",
+  "version": "1.0.0"
+}
